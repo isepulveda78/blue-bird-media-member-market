@@ -1,0 +1,13 @@
+{
+  "name": "bluebirdmedia/blue-bird-media-member-market",
+  "description": "Testing scaffold for the Blue Bird Media Member Market plugin",
+  "type": "project",
+  "require-dev": {
+    "phpunit/phpunit": "^9.6"
+  },
+  "autoload": {
+    "classmap": [
+      "includes/class-bluebird-member-market-utils.php"
+    ]
+  }
+}
